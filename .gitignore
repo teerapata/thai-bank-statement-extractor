@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# ห้ามเผลอ commit สเตทเมนต์จริง — ไฟล์พวกนี้มีชื่อ เลขบัญชี และรายการเงินของคนจริง
+*.pdf
+samples/
+statements/
+
+.DS_Store
+.env*
+.vercel

@@ -1,0 +1,11 @@
+[project]
+name = "thai-bank-statement-extractor"
+version = "0.1.0"
+description = "Extract transactions from Thai bank e-statement PDFs (KBANK, SCB, TTB, LHB) into JSON"
+requires-python = ">=3.10"
+dependencies = ["pdfplumber>=0.11"]
+license = { text = "MIT" }
+keywords = ["thailand", "bank", "statement", "pdf", "kbank", "scb", "ttb", "fintech"]
+
+[project.urls]
+Homepage = "https://github.com/teerapata29/thai-bank-statement-extractor"
